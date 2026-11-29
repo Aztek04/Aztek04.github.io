@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.aztek04.twa",
+        "sha256_cert_fingerprints": ["A0:F8:75:D9:B4:F3:48:5E:7E:9B:7E:94:16:FA:56:48:3F:79:B4:A2:15:DD:49:A7:9C:09:5F:97:12:67:16:CE"]
+      }
+    }]
