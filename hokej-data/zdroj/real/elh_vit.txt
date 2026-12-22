@@ -1,0 +1,35 @@
+# VIT
+49|Dominik Hrachovina|G|1994|CZE|L|83|0|0|
+31|Patrik Švancara|G|2002|CZE|L|2|0|0|
+5|Patrik Brůna|D|2004|CZE|L|50|0|8|
+8|Patrik Demel|D|1995|CZE|L|132|5|14|
+6|Alex Drábek|D|2007|CZE|L|1|0|0|
+17|Tomáš Heřman|D|2006|CZE|L|1|0|0|
+93|Rhett Holland|D|1993|CAN|R|26|1|2|
+12|Samuel Kňažko|D|2002|SVK|L|58|5|18|I
+4|Joe Leahy|D|1997|CAN|L|61|3|9|
+41|Mateusz Majkowski|D|2007|POL|L|0|0|0|
+79|Tomáš Pavelka|D|1993|CZE|L|28|3|5|
+26|Vojtěch Port|D|2005|CZE|R|59|0|2|
+10|Tomáš Tomaškovič|D|2007|SVK|R|0|0|0|
+38|Jakub Zbořil|D|1997|CZE|L|64|5|19|C I
+57|Radek Číp|RW|1992|CZE|R|1|0|0|L
+24|Jindřich Abdul|LW|1996|CZE|L|97|31|40|
+28|Jan Bernovský|RW|2001|CZE|R|95|10|9|I
+81|David Cienciala|C|1995|CZE|L|27|3|8|L
+22|Šimon Fasner|C|2007|CZE|L|28|3|1|
+16|Sebastian Glas|C|2006|CZE|R|2|0|0|
+67|Jan Hladoník|C|1999|CZE|L|124|24|16|I
+27|Marek Hrivík|C|1991|SVK|L|62|9|23|A I
+11|Marek Kalus|LW|1993|CZE|L|296|75|83|A
+39|Jakub Lacka|LW|1998|SVK|R|18|0|2|
+34|Krzysztof Maciaś|RW|2004|POL|L|77|9|7|
+47|Jordan Martel|RW|1998|CAN|R|6|1|1|L
+43|Michael Nazad|C|2007|CZE|L|2|0|0|
+19|Anthony Nellis|C|1994|CAN|L|130|53|46|
+82|Dominik Petr|C|2005|CZE|L|15|0|1|
+25|Michal Šebesta|LW|2008|CZE|L|8|1|2|
+89|Jan Šír|C|2000|CZE|R|58|4|5|
+14|Šimon Stránský|LW|1997|CZE|L|160|30|41|
+21|Chad Yetman|C|2000|CAN|R|106|25|44|
+91|Matěj Žídek|RW|2006|CZE|L|2|0|0|

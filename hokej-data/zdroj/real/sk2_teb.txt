@@ -1,0 +1,24 @@
+# TEB
+25|Samuel Baros|G|1994|SVK|L|0|0|0|
+1|Juraj Busniak|G|2005|SVK|L|0|0|0|
+17|Bruno Bajza|D|2006|SVK|L|0|0|0|
+20|Alex Robert Bily|D|2004|SVK|R|0|0|0|
+26|Roman Karaffa|D|1999|SVK|L|0|0|0|
+15|Branislav Kral|D|2006|SVK|L|0|0|0|
+4|Patrik Luza|D|1994|SVK|R|0|0|0|
+83|Peter Novajovsky|D|1989|SVK|L|0|0|0|
+2|Maxim Petras|D|2006|SVK|L|0|0|0|
+15|Kristian Renner|D|2007|SVK|L|0|0|0|
+7|Martin Stajnoch|D|1990|SVK|R|0|0|0|
+19|Roman Taliga|D|2007|SVK|L|0|0|0|
+22|Simon Betak|RW|1995|SVK|L|0|0|0|
+32|Frantisek Dej|C|2005|SVK|L|0|0|0|
+17|Jakub Durisin|F|2007|SVK|L|0|0|0|
+20|Leo Habda|F|2008|SVK|R|0|0|0|
+17|Matej Hasaj|C|2008|SVK|R|0|0|0|
+41|Patrik Lusnak|LW|1988|SVK|R|0|0|0|C
+8|Richard Petras|F|2002|SVK|L|0|0|0|
+29|Samuel Petras|C|1995|SVK|L|0|0|0|
+96|Tomas Pilat|C|2005|SVK|R|0|0|0|
+63|Miroslav Preisinger|C|1991|SVK|L|0|0|0|
+72|Tomas Urge|F|2005|SVK|L|0|0|0|

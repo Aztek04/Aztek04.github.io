@@ -1,0 +1,29 @@
+# STO
+63|Tyler Parks|G|1992|USA|R|0|0|0|
+70|Theo Rooseboom de Vries|G|2000|NOR|L|0|0|0|
+35|Leon Andrés Nereng-Olsen|G|2008|NOR|L|0|0|0|
+42|Sondre Berg|D|2008|NOR|L|0|0|0|
+28|Christian Bull|D|1996|NOR|L|0|0|0|
+16|Ole Einar Engeland Andersen|D|1999|NOR|L|0|0|0|
+5|Joe Gatenby|D|1997|CAN|R|0|0|0|
+88|Andreas Hjelm|D|1988|SWE|L|0|0|0|
+54|Sander Dilling Hurrød|D|2000|NOR|L|0|0|0|
+19|Amil Krupic|D|1995|SWE|L|0|0|0|
+33|Jesper Martinsen Lilleberg|D|2002|NOR|L|0|0|0|
+26|Mathias Papuga|D|2004|NOR|L|0|0|0|
+77|Sverre Rønningen|D|2001|NOR|L|0|0|0|
+29|David Aas-Larsen|C|2003|NOR|L|0|0|0|
+12|Jacob Berglund|C|1991|NOR|L|0|0|0|
+86|Austin Cangelosi|C|1994|USA|R|0|0|0|
+83|Kenneth Pappalardo Gulbrandsen|C|2001|NOR|L|0|0|0|
+13|Simon Hjalmarsson|LW|1989|SWE|L|0|0|0|
+68|Henrik Knold|C|1996|NOR|L|0|0|0|
+27|Andreas Martinsen|LW|1990|NOR|L|0|0|0|
+43|Linus Paulsen Morken|F|2006|NOR|L|0|0|0|
+92|Oliver Kaatorp Nilsgård|LW|2006|NOR|L|0|0|0|
+24|Stian Kaltrud Nystuen|LW|1996|NOR|L|0|0|0|
+22|Martin Rønnild|C|1996|NOR|L|0|0|0|
+17|Eirik Salsten|C|1994|NOR|L|0|0|0|
+45|Axel Sandnes|F|2005|NOR|L|0|0|0|
+40|Isac Skedung|C|1997|SWE|L|0|0|0|
+14|Liam Sætre|F|2005|NOR|L|0|0|0|

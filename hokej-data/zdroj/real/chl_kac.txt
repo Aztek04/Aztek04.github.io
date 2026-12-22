@@ -1,0 +1,25 @@
+# KAC
+31|Sebastian Dahm|G|1987|DEN|L|0|0|0|
+30|Mareks Mitens|G|1998|LAT|L|0|0|0|
+33|Florian Vorauer|G|1999|AUT|L|0|0|0|
+28|Mattias Göransson|D|1995|SWE|L|0|0|0|
+41|Jesper Jensen Aabo|D|1991|DEN|L|0|0|0|A
+3|Will MacKinnon|D|2000|USA|L|0|0|0|
+82|Thimo Nickl|D|2001|AUT|R|0|0|0|
+64|Maximilian Preiml|D|2003|AUT|R|0|0|0|
+6|Tobias Sablattnig|D|2003|AUT|L|0|0|0|
+92|Clemens Unterweger|D|1992|AUT|L|0|0|0|A
+94|Jan Drozg|LW|1999|SLO|R|0|0|0|
+90|Matt Fraser|LW|1990|CAN|L|0|0|0|
+89|Raphael Herburger|C|1989|AUT|L|0|0|0|
+85|Fabian Hochegger|LW|2001|AUT|R|0|0|0|
+29|Jacob Hudson|C|2000|CAN|R|0|0|0|
+27|Thomas Hundertpfund|C|1989|AUT|L|0|0|0|C
+24|Stefan Klassek|F|2003|AUT|R|0|0|0|
+9|Jan Mursak|C|1988|SLO|R|0|0|0|
+98|Daniel Obersteiner|C|1998|AUT|L|0|0|0|
+8|Nick Petersen|RW|1989|CAN|R|0|0|0|
+16|Simeon Schwinger|LW|1997|AUT|L|0|0|0|
+74|Travis St. Denis|C|1992|CAN|L|0|0|0|
+81|Finn van Ee|C|2003|AUT|L|0|0|0|
+19|David Waschnig|LW|2007|AUT|L|0|0|0|

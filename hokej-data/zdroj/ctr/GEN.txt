@@ -1,0 +1,30 @@
+Stéphane Charlin|2000|27/28
+Joren van Pottelberghe|1997|26/27
+Franck Demierre|2007|26/27
+Adam Boqvist|2000|27/28
+Jérémie Bucheler|2000|26/27+1
+Giancarlo Chanton|2002|28/29
+Mika Henauer|2000|27/28
+Roger Karrer|1997|27/28
+Simon Le Coultre|1999|29/30
+Loïc Mukuna|2008|27/28
+Vili Saarijärvi|1997|29/30
+Dave Sutter|1992|27/28
+Ramon Untersander|1991|27/28
+Jason Akeson|1990|26/27
+Tim Bozon|1994|28/29
+Arthur Dandois|2007|26/27
+Markus Granlund|1993|27/28
+Luca Hischier|1995|27/28
+Josh Jooris|1990|28/29
+Johnny Kneubuehler|1996|29/30
+Tristan Lemyre|2001|26/27+1
+Sakari Manninen|1992|26/27
+Marco Miranda|1998|26/27
+Nicolas Müller|1999|27/28
+Vincent Praplan|1994|28/29
+Jesse Puljujärvi|1998|29/30
+Tanner Richard|1993|27/28
+Noah Rod|1996|29/30
+Matthew Verboon|2000|29/30
+Jimmy Vesey|1993|26/27

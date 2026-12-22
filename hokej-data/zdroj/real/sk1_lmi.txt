@@ -1,0 +1,32 @@
+# LMI
+1|Andrei Kareyev|G|1994|RUS|L|10|0|0|
+39|Filip Lindberg|G|1999|FIN|L|14|0|0|
+31|Richard Noskovic|G|2002|SVK|L|7|0|0|
+30|Samuel Sameliak|G|2007|SVK|L|0|0|0|
+52|Sena Acolatse|D|1990|USA|R|23|6|14|
+25|Alex Cajkovic|D|2005|SVK|L|24|1|4|
+5|Aidan De La Gorgendiere|D|2002|CAN|L|27|6|13|A
+76|Frederik Fekiac|D|1995|SVK|R|161|10|33|
+12|Pavol Funtek|D|2003|SVK|L|27|0|4|
+73|Andrej Golian|D|2001|SVK|L|14|0|3|
+16|Maxim Kadlubiak|D|2007|SVK|L|37|0|1|
+98|Lukas Lalik|D|2000|SVK|L|154|6|23|
+95|Simon Suranyi|D|2008|SVK|L|0|0|0|
+25|Adrian Zubák|D|2002|SVK|R|0|0|0|
+23|Adam Barcik|LW|2005|SVK|R|22|0|1|
+19|Michal Chovan|LW|1987|SVK|L|26|3|17|A
+29|Ryan Chyzowski|LW|2000|CAN|L|27|10|4|
+44|Brandon Coe|RW|2001|CAN|R|27|11|17|
+51|Max Ferkodic|RW|2004|SVK|L|80|20|22|
+71|Miroslav Kalousek|LW|2009|SVK|L|9|1|2|
+0|Ondrej Maruna|C|2006|SVK|L|0|0|0|
+67|Kristof Molnar|RW|2005|SVK|L|15|0|3|L
+66|Jakub Nespala|RW|2000|SVK|L|142|19|22|
+77|Richard Podolinsky|F|2004|SVK|L|53|1|3|
+24|Adam Sabadka|F|2006|SVK|R|0|0|0|
+95|Miroslav Satan|C|2006|SVK|L|15|3|1|
+0|Alexander Milan Sejna|RW|2006|SVK|L|36|1|0|
+18|Jakub Sukel|RW|1996|SVK|L|352|63|84|C
+17|Michal Uhrík|LW|1993|SVK|L|500|74|82|A
+22|Marek Vankus|C|1999|SVK|L|205|27|27|
+58|Matus Vojtech|RW|2005|SVK|R|152|36|33|

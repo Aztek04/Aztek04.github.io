@@ -1,0 +1,25 @@
+# TOP
+32|Jakub Irsak|G|2005|SVK|L|0|0|0|
+31|Dean Mirt|G|2006|SVK|L|0|0|0|
+81|Ilya Babrusev|D|1996|RUS|R|0|0|0|
+22|Matej Bajza|D|2007|SVK|L|0|0|0|
+66|Milos Bystrican|D|1990|SVK|R|0|0|0|C
+71|Marco Ejem|D|2002|SVK|L|0|0|0|
+77|Michal Hruska|D|2004|SVK|L|0|0|0|
+89|Adam Kremnicky|D|2004|SVK|R|0|0|0|
+6|Petr Kubos|D|2001|CZE|L|0|0|0|
+21|Jakub Strban|D|2006|SVK|L|0|0|0|
+23|Matus Bajzik|RW|2003|SVK|L|0|0|0|
+26|Patrik Becka|C|1997|SVK|L|0|0|0|
+22|Martin Benko|RW|2004|SVK|R|0|0|0|
+19|Matus Bodnar|LW|1998|SVK|L|0|0|0|
+24|Tim Danielcak|LW|2003|SVK|L|0|0|0|
+29|Alex Geci|C|2003|SVK|L|0|0|0|
+96|Jindrich Habermann|F|2006|CZE|L|0|0|0|
+28|Thomas Pavel Hurtaj|F|2006|SVK|L|0|0|0|
+97|Mario Kohut|C|2007|SVK|L|0|0|0|
+8|Adam Matej|LW|1999|SVK|L|0|0|0|
+88|Antonio Ozvald|RW|2003|SVK|R|0|0|0|
+41|Samuel Palenik|C|2007|SVK|L|0|0|0|
+39|Edmund Piacka|RW|1992|SVK|R|0|0|0|
+27|Jakub Ruzek|LW|2004|SVK|L|0|0|0|

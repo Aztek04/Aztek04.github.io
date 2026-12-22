@@ -1,0 +1,32 @@
+# FRI
+1|Loic Galley|G|2002|SUI|L|0|0|0|
+35|Ludovic Waeber|G|1996|SUI|L|0|0|0|
+96|Andrea Glauser|D|1996|SUI|R|0|0|0|C
+56|Martin Grangier|D|2006|SUI|L|0|0|0|
+41|Tim Grossniklaus|D|1995|SUI|L|0|0|0|L
+26|Alessio Guignard|D|2006|SUI|L|0|0|0|
+7|Benoit Jecker|D|1994|SUI|L|0|0|0|
+33|Ludvig Johnson|D|2006|SUI|L|0|0|0|
+3|Michael Kapla|D|1994|USA|L|0|0|0|
+12|Patrik Nemeth|D|1992|SWE|L|0|0|0|
+27|Yannick Rathgeb|D|1995|SUI|R|0|0|0|
+5|Simon Seiler|D|1996|SUI|L|0|0|0|
+77|Maximilian Streule|D|2003|SUI|L|0|0|0|
+14|William Worge Kreü|D|2000|SWE|L|0|0|0|
+22|Christoph Bertschy|C|1994|SUI|R|0|0|0|C
+42|Dominik Binias|F|2002|CZE|R|0|0|0|L
+21|Henrik Borgström|C|1997|FIN|L|0|0|0|
+95|Jacob de la Rose|C|1995|SWE|L|0|0|0|A
+93|Jan Dorthe|C|2005|SUI|L|0|0|0|
+54|Flavien Etter|C|2007|SUI|L|0|0|0|
+11|Lucas Hedlund|C|2006|SWE|L|0|0|0|
+0|Joona Luoto|LW|1997|FIN|L|0|0|0|
+97|Nathan Marchon|C|1997|SUI|L|0|0|0|
+37|Kevin Nicolet|RW|2003|SUI|R|0|0|0|
+39|Jamiro Reber|C|2006|SUI|L|0|0|0|
+29|Anthony Richard|C|1996|CAN|L|0|0|0|
+73|Sandro Schmid|C|2000|SUI|L|0|0|0|A
+9|Marcus Sörensen|LW|1992|SWE|L|0|0|0|
+40|Jonas Taibel|C|2004|SUI|L|0|0|0|
+23|Samuel Walser|C|1992|SUI|L|0|0|0|
+54|Théo Zosso|RW|2007|SUI|L|0|0|0|

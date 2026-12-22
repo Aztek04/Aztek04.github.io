@@ -1,0 +1,32 @@
+# ZVO
+1|Patrik Brezani|G|2007|SVK|L|9|0|0|
+25|Lukas Fürsten|G|2005|SVK|L|0|0|0|
+33|Lukas Klimes|G|1994|CZE|L|20|0|0|
+48|Samuel Barcik|D|2005|SVK|R|81|0|4|
+0|Julius Bergman|D|1995|SWE|R|0|0|0|
+86|Daniel Brejcak|D|1986|SVK|L|70|1|11|
+8|Marek Daloga|D|1989|SVK|L|142|10|29|C
+34|Gianni Fairbrother|D|2000|CAN|L|72|5|17|
+4|Jakub Halama|D|2006|SVK|L|0|0|0|
+7|Sebastian Jasecko|D|2003|SVK|R|0|0|0|
+4|Davis Pennington|D|2001|USA|L|10|1|3|
+18|Marko Pozgay|D|2008|SVK|L|26|1|0|
+14|Ladislav Romancik|D|1996|SVK|R|12|0|1|
+20|Tobias Uhlik|D|2007|SVK|L|0|0|0|
+44|Juraj Valach|D|1989|SVK|R|217|20|37|A
+88|Alex Rene Bartakovics|C|2004|SVK|R|24|0|8|
+19|Cole Cassels|C|1995|CAN|R|77|10|52|
+27|Sean Josling|RW|1999|CAN|R|0|0|0|
+12|Danny Katic|LW|2000|CAN|L|11|5|7|
+92|Jakub Kolenic|RW|2002|SVK|R|173|22|37|
+17|Jozef Kukos|F|2005|SVK|L|56|2|3|
+11|Jan Lasak|RW|2002|SVK|L|0|0|0|
+43|Matej Macek|RW|1998|SVK|L|135|34|24|
+75|Patrik Marcinek|C|1998|SVK|L|383|69|94|
+42|Aurel Naus|RW|1998|SVK|L|21|7|4|
+10|Richard Nemec|C|2002|SVK|L|27|3|8|
+89|Daniel V. Tkac|C|2000|SVK|L|27|6|8|
+47|Richard Unterfranc|F|2008|SVK|L|19|0|1|
+23|Marek Viedensky|C|1990|SVK|R|146|26|58|
+94|Alex Výhonský|RW|1994|SVK|L|0|0|0|
+24|Peter Zuzin|C|1990|SVK|L|654|154|254|A

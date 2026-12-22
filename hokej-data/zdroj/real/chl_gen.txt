@@ -1,0 +1,31 @@
+# GEN
+38|Stéphane Charlin|G|2000|SUI|L|0|0|0|
+1|Joren van Pottelberghe|G|1997|SUI|L|0|0|0|
+1|Franck Demierre|G|2007|SUI|L|0|0|0|
+3|Adam Boqvist|D|2000|SWE|R|0|0|0|
+8|Jérémie Bucheler|D|2000|CAN|R|0|0|0|
+14|Giancarlo Chanton|D|2002|SUI|L|0|0|0|
+18|Mika Henauer|D|2000|SUI|L|0|0|0|
+25|Roger Karrer|D|1997|SUI|R|0|0|0|
+90|Simon Le Coultre|D|1999|SUI|L|0|0|0|A
+50|Loïc Mukuna|D|2008|SUI|L|0|0|0|
+46|Vili Saarijärvi|D|1997|FIN|R|0|0|0|A
+77|Dave Sutter|D|1992|SUI|R|0|0|0|
+5|Ramon Untersander|D|1991|SUI|R|0|0|0|
+91|Jason Akeson|RW|1990|CAN|R|0|0|0|
+94|Tim Bozon|LW|1994|FRA|L|0|0|0|
+98|Arthur Dandois|LW|2007|SUI|L|0|0|0|
+60|Markus Granlund|C|1993|FIN|L|0|0|0|
+13|Luca Hischier|C|1995|SUI|L|0|0|0|
+19|Josh Jooris|C|1990|CAN|R|0|0|0|
+33|Johnny Kneubuehler|C|1996|SUI|L|0|0|0|
+93|Tristan Lemyre|C|2001|CAN|R|0|0|0|C
+65|Sakari Manninen|C|1992|FIN|L|0|0|0|
+85|Marco Miranda|LW|1998|SUI|L|0|0|0|
+20|Nicolas Müller|C|1999|SUI|R|0|0|0|
+11|Vincent Praplan|C|1994|SUI|R|0|0|0|
+9|Jesse Puljujärvi|RW|1998|FIN|R|0|0|0|
+71|Tanner Richard|C|1993|SUI|L|0|0|0|
+96|Noah Rod|LW|1996|SUI|L|0|0|0|C
+23|Matthew Verboon|RW|2000|SUI|L|0|0|0|
+16|Jimmy Vesey|LW|1993|USA|L|0|0|0|

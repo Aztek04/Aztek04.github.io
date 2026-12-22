@@ -1,0 +1,24 @@
+# MAR
+39|Branislav Bernat|G|1998|SVK|L|0|0|0|
+30|Pavol Matovcik|G|2002|SVK|L|0|0|0|
+79|Jakub Murin|G|2006|SVK|L|0|0|0|
+42|Jakub Burzik|D|1997|SVK|L|0|0|0|
+10|Michal Chatrnuch|D|2000|SVK|L|0|0|0|
+98|Jakub Jakubik|D|1998|SVK|L|0|0|0|
+73|Matus Lukas Lavicka|D|2001|SVK|L|0|0|0|
+81|Jozef Mysiak|D|2002|SVK|L|0|0|0|
+74|Marek Pacalaj|D|1994|SVK|R|0|0|0|
+13|Tomas Rusina|D|1994|SVK|R|0|0|0|
+28|Daniel Babka|C|1996|SVK|L|0|0|0|
+93|Martin Barto|C|1999|SVK|L|0|0|0|
+59|Matej Bellus|LW|2005|SVK|L|0|0|0|
+14|Milos Fafrak|RW|1999|SVK|L|0|0|0|
+66|Dominik Fujerik|C|1993|SVK|L|0|0|0|
+7|Karol Krizan|C|2005|SVK|L|0|0|0|
+24|Tomas Naus|LW|2001|SVK|L|0|0|0|
+88|Adam Pauliny|C|2000|SVK|R|0|0|0|
+87|Adam Stransky|C|2002|SVK|L|0|0|0|
+18|Ivan Thomka|C|2004|SVK|L|0|0|0|
+23|Roman Vano|C|2002|SVK|R|0|0|0|
+8|Vladimir Vybiral|LW|1998|SVK|L|0|0|0|
+67|Tomas Zaborsky|LW|1987|SVK|L|0|0|0|C

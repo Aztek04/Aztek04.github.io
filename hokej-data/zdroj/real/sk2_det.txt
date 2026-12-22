@@ -1,0 +1,25 @@
+# DET
+33|Maros Jencik|G|2007|SVK|L|0|0|0|
+39|Kristof Krnac|G|2008|SVK|L|0|0|0|
+30|Adam Trencan|G|1990|SVK|L|0|0|0|
+43|Matej Bais|D|2003|SVK|L|0|0|0|
+0|Matus Kuzma|D|2007|SVK|L|0|0|0|
+14|Matej Stefan Lörincz|D|2004|SVK|L|0|0|0|
+10|Adam Patlevic|D|2009|SVK|R|0|0|0|
+27|Mark Pozsar|D|1998|HUN|L|0|0|0|
+19|Andrej Skultety|D|2001|SVK|L|0|0|0|
+8|Jozef Sladok|D|1988|SVK|L|0|0|0|C
+10|Boris Babeliak|F|2003|SVK|L|0|0|0|
+41|Jan Chlepcok|RW|1998|SVK|L|0|0|0|
+34|Martin Daloga|LW|1992|SVK|L|0|0|0|
+17|Dusan Dobis|F|2007|SVK|L|0|0|0|
+0|Filip Hudak|C|1998|SVK|L|0|0|0|
+23|Dominik Kalamar|LW|2005|SVK|R|0|0|0|
+71|Michal Kubas|LW|2006|SVK|L|0|0|0|
+82|Jakub Ragan|LW|2002|SVK|L|0|0|0|
+17|Danila Sachkov|F|2003|RUS|L|0|0|0|
+23|Juraj Simko|F|2008|SVK|L|0|0|0|
+88|Patrik Sokoli|LW|2003|SVK|R|0|0|0|
+0|Kristian Strocka|F|2002|SVK|L|0|0|0|
+12|Marek Ziros|F|2007|SVK|L|0|0|0|
+25|Ivan Zorvan|RW|1989|SVK|L|0|0|0|

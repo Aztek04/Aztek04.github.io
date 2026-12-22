@@ -1,0 +1,29 @@
+# ROG
+70|Calle Clang|G|2002|SWE|L|0|0|0|
+75|Arvid Holm|G|1998|SWE|L|0|0|0|
+7|Ludvig Claesson|D|1996|SWE|L|0|0|0|
+4|Nate Clurman|D|1998|USA|R|0|0|0|
+44|Calvin de Haan|D|1991|CAN|L|0|0|0|
+95|Mark Friedman|D|1995|CAN|R|0|0|0|
+58|Filip Johansson|D|2000|SWE|R|0|0|0|
+5|Axel Kumlin|D|2002|SWE|R|0|0|0|
+6|Paul LaDue|D|1992|USA|R|0|0|0|
+51|Calle Själin|D|1999|SWE|L|0|0|0|
+17|Nils Bartholdsson|F|2008|SWE|R|0|0|0|
+28|Anton Bengtsson|C|1993|SWE|L|0|0|0|C
+67|Leon Bristedt|LW|1995|SWE|L|0|0|0|A
+73|Adam Erne|F|1995|USA|L|0|0|0|
+18|Dennis Everberg|F|1991|SWE|L|0|0|0|A
+62|Lubos Horky|RW|1997|CZE|R|0|0|0|
+21|Oskar Jellvik|F|2003|SWE|L|0|0|0|
+46|Joel Kellman|C|1994|SWE|L|0|0|0|
+40|Mikael Kim|C|2008|SWE|L|0|0|0|
+94|Tinus Luc Koblar|C|2007|NOR|L|0|0|0|L
+83|Karson Kuhlman|C|1995|USA|R|0|0|0|
+20|Johannes Neumann|C|2006|AUT|L|0|0|0|
+22|Fredrik Olofsson|C|1996|SWE|L|0|0|0|A
+8|Linus Sandin|RW|1996|SWE|R|0|0|0|
+32|Isac Solberg|F|2005|SWE|L|0|0|0|
+37|Albin Sundsvik|C|2001|SWE|L|0|0|0|
+72|Daniel Zaar|RW|1994|SWE|R|0|0|0|
+41|Simon Zether|C|2005|SWE|R|0|0|0|

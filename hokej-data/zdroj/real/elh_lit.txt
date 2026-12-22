@@ -1,0 +1,37 @@
+# LIT
+30|Pavel Cajan|G|2002|CZE|L|44|0|0|
+32|Adam Kubík|G|2004|CZE|R|2|0|0|
+42|Matej Tomek|G|1997|SVK|L|111|0|0|
+21|Ondřej Baláž|D|2002|CZE|L|101|1|11|
+36|Vít Beran|D|2004|CZE|L|34|1|1|
+27|Kevin Czuczman|D|1991|CAN|L|169|4|23|
+4|Vojtěch Husinecký|D|2005|CZE|R|56|2|2|I
+72|Jānis Jaks|D|1995|LVA|R|117|16|55|
+11|Michal Moravčík|D|1994|CZE|L|36|2|10|
+3|Adam Polášek|D|1991|CZE|L|116|6|15|
+76|Petr Soušek|D|2006|CZE|L|4|0|0|
+81|Stanislav Svozil|D|2003|CZE|L|16|2|3|L D
+18|Filip Tittl|D|2007|CZE|L|10|0|1|I
+79|Matěj Balvín|C|2010|CZE|R|1|0|0|
+29|Jonáš Bednařík|LW|2007|CZE|L|8|0|0|
+39|Cole Coskey|RW|1999|USA|R|3|2|2|I L
+62|Michal Gut|C|2002|CZE|L|157|14|16|I
+75|Martin Havelka|LW|1998|CZE|L|273|4|25|
+87|Josef Jícha|C|1997|CZE|L|189|10|17|I
+64|Ondřej Jurčík|C|1992|CZE|L|539|35|46|
+25|David Kaše|C|1997|CZE|L|138|41|74|
+73|Ondřej Kaše|RW|1995|CZE|R|145|50|87|A
+10|Petr Koblasa|RW|1993|CZE|R|170|53|44|
+23|Vojtěch Kysela|LW|2001|CZE|L|1|0|0|L
+13|David Kämpf|C|1995|CZE|L|21|7|5|A
+74|Matěj Mastalířský|LW|2005|CZE|L|127|15|17|
+86|Tadeáš Míček|RW|2007|CZE|L|1|0|0|J
+19|Ondřej Najman|C|1998|CZE|L|7|0|0|
+14|Jan Peroutka|C|2006|CZE|L|2|0|0|
+35|Theodor Pištěk|RW|2001|CZE|R|69|13|6|
+8|Viktor Šámal|C|2007|CZE|L|23|3|1|
+28|Jan Sprynar|RW|2005|CZE|R|49|2|4|
+91|Matúš Sukeľ|C|1996|SVK|L|221|55|60|C
+40|Štěpán Turek|RW|2001|CZE|R|1|0|0|L
+20|Tomáš Urban|C|2002|CZE|L|43|2|6|L
+12|Paweł Zygmunt|RW|1999|POL|R|259|25|20|I

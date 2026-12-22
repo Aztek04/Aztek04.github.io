@@ -1,0 +1,25 @@
+Lars Johansson|1987|27/28
+Tobias Normann|2001|28/29
+Christian Folin|1991|26/27
+Filip Hasa|2000|28/29
+Isac Heens|1999|28/29
+Linus Högberg|1998|26/27
+Samuel Johannesson|2000|27/28
+Stefan Milosevic|2003|27/28
+Tom Nilsson|1993|27/28
+Henrik Tömmernes|1990|28/29
+Filip Cederqvist|2000|31/32
+Graeme Clarke|2001|26/27
+Liam Dower-Nilsson|2003|27/28
+Samuel Fagemo|2000|28/29
+Max Friberg|1992|28/29
+Noah Hasa|2003|28/29
+Mads Kongsbak Klyvø|2007|27/28
+Nicklas Lasu|1989|26/27
+Max Lindholm|1997|26/27
+Bosse Meijer|2008|27/28
+Cédric Paré|1999|26/27
+Jacob Peterson|1999|28/29
+Patrik Puistola|2001|27/28
+Erik Thorell|1992|26/27
+Max Westergård|2007|27/28
