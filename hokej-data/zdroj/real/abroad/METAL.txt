@@ -1,0 +1,231 @@
+@Herlev Eagles
+Christian Elmose|G|2001|DEN|26
+Alexander Hellnemo|G|2004|SWE|26
+Jonatan Hintze|G|2003|DEN|-
+Isak Ask|D|2002|SWE|26
+Charlie Curti|D|1995|USA|26
+Karl Falk|D|2000|SWE|26
+Isac Jonsson|D|2000|SWE|26
+Marius Kring Andersen|D|2005|DEN|26
+Oliver Kristensen|D|2006|DEN|26
+Christopher Mulberg|D|2004|DEN|26
+Noah Samsøe|D|1999|DEN|26
+Matthias Asperup|F|1995|DEN|27
+Victor Cubars|F|2000|DEN|26
+Nikolaj Druva|F|2005|DEN|-
+Gustav Green|F|2000|DEN|26
+Isac Göransson|F|2003|SWE|26
+Mikkel Holm Skjellerup|F|2002|DEN|26
+Sebastian Holm-Pedersen|F|2004|DEN|26
+Mathias Ingemann Larsen|F|2005|DEN|26
+Joseph Jonsson|F|1997|SWE|26
+Oskar Just Petersen|F|2004|DEN|26
+David Karlström|F|2001|SWE|26
+Oliver Marklund|F|2004|DEN|-
+Daniel Petersen|F|2002|DEN|26
+Carl Skärström|F|1998|SWE|26
+Oliver True|F|2000|DEN|26
+@Esbjerg Energy
+Nicolaj Henriksen|G|1995|DEN|26
+Mathias John Just Petersen|G|2004|DEN|-
+Markus Majeske Madsen|G|2007|DEN|-
+Mathias Seldrup|G|1996|DEN|26
+Matt Cairns|D|1998|CAN|26
+Parker Gavlas|D|1999|CAN|26
+Anders Krogsgaard|D|1996|DEN|26
+Arturs Kulda|D|1988|LAT|26
+Elvis Laskovs|D|2004|LAT|26
+Rasmus Schultz Lyø|D|1994|DEN|26
+Mikkel Rask Nielsen|D|2002|DEN|26
+Niklas Andersen|F|1997|DEN|26
+Edvards Bergmanis|F|2002|LAT|26
+Rasmus Bjerrum|F|1992|DEN|26
+Grayson Downing|F|1992|CAN|26
+Tobias Ebener|F|2005|DEN|26
+Zane Franklin|F|1999|CAN|26
+Oliver Kjær|F|2000|DEN|26
+Troy Lajeunesse|F|1997|CAN|26
+Oliver Marloth|F|2004|DEN|26
+Thomas Mondrup|F|2004|DEN|26
+Victor Sand|F|2003|DEN|26
+Sebastian Skovning|F|2005|DEN|26
+Gemel Smith|F|1994|CAN|26
+Nicolas Werbik|F|1997|CZE|26
+Victor Zulow Laursen|F|2007|DEN|-
+@SønderjyskE Ishockey
+Thomas Lillie|G|1996|DEN|26
+William Rørth|G|1999|DEN|26
+Jacob Boll|D|1995|DEN|26
+Gustav Bouramman|D|1997|SWE|26
+Patrick Madsen|D|1993|DEN|27
+Oliver Nielsen|D|2006|DEN|26
+Victor Nielsen|D|2005|DEN|26
+Oscar Schulze|D|2000|DEN|26
+Alexander Ytterell|D|1991|SWE|26
+Marcus Almquist|F|2003|DEN|26
+Marcus Bryhnisveen|F|1994|NOR|26
+Magnus Carlsen|F|2000|DEN|26
+Eric Florchuk|F|2000|CAN|26
+Jonas Hansen|F|2003|DEN|26
+Mathias Hansen|F|2001|DEN|27
+Václav Karabáček|F|1996|CZE|26
+Jarid Lukosevicius|F|1995|CAN|26
+Johan Lundgren|F|1995|SWE|-
+Andreas Mogensen|F|2008|DEN|27
+Peter Truelsen|F|2006|DEN|26
+William Uhre|F|2006|DEN|26
+Raimonds Vītoliņš|F|2002|LAT|26
+@Herning Blue Fox
+Janis Fecers|G|2005|LAT|-
+Georg Sørensen|G|1995|DEN|26
+Terrance Amorosa|D|1994|CAN|-
+Oskars Cibuļskis|D|1988|LAT|-
+Ian Glinski|D|2007|DEN|-
+Emil Kristensen|D|1992|DEN|27
+Kasper Larsen|D|2002|DEN|26
+Mads Larsen|D|1995|DEN|26
+Matteus Söderbom|D|2004|SWE|-
+Lukas Bang|F|2002|DEN|26
+Mathias Bau Hansen|F|1993|DEN|28
+Lasse Bærentsen|F|2007|DEN|-
+Valdemar Bilgrav|F|2007|DEN|-
+Martin Damgaard|F|2007|DEN|-
+Jared Dmytriw|F|1998|CAN|-
+Martin Eskildsen|F|1996|DEN|26
+Silas Ettrup|F|2007|DEN|-
+Oliver Kiljunen|F|1998|FIN|-
+Hjalte Kruse Thomsen|F|2005|DEN|26
+Anton Linde|F|2006|DEN|-
+Kevin O'Neil|F|1998|USA|-
+Mikkel Poulsen|F|2008|DEN|-
+Morten Poulsen|F|1988|DEN|26
+Phillip Schultz|F|2000|DEN|-
+Artturi Toivola|F|1998|FIN|-
+@Odense Bulldogs
+Roar Løwe Nielsen|G|2008|DEN|27
+Frederik Søgaard|G|2001|DEN|26
+Emil Zetterquist|G|1998|SWE|26
+Jacob Andersson|D|1995|SWE|26
+Daniel Baastrup Andersen|D|1999|DEN|26
+Oliver Maximus Dahlmann|D|2005|DEN|26
+Mikkel Hansen|D|1999|DEN|27
+Martin Larsen|D|1994|DEN|27
+Ross MacDougall|D|1997|CAN|26
+Jerry Välipirtti|D|2001|DEN|27
+Jonathan Brinkman|F|2001|DEN|28
+Didrik Henbrant|F|1998|SWE|26
+Kristian Jensen|F|1996|DEN|27
+Markus Jensen|F|1996|DEN|27
+Sebastian Maddock Rasmussen|F|2004|DEN|27
+Luka Maver|F|1997|SLO|26
+Mathias Kløve Mogensen|F|2005|DEN|27
+Rasmus Olesen|F|2006|DEN|27
+Radim Piroutek|F|1999|CZE|27
+Maksim Popovic|F|2001|DEN|26
+Simon Schleicher|F|2001|DEN|27
+Leevi Teissala|F|2001|FIN|26
+Maxim Trépanier|F|1999|CAN|26
+Dawson Tritt|F|2000|USA|26
+@Rødovre Mighty Bulls
+Mathieu Caron|G|2000|CAN|26
+Miku Ronkainen|G|1997|FIN|26
+Bertram Witomski|G|2006|DEN|26
+Frederick Amondsen|D|2006|DEN|26
+Sebastian Bergholt|D|1993|DEN|26
+Lasse Carlsen|D|1999|DEN|26
+Nicolai Ebdrup|D|2008|DEN|-
+Jerkko Rämö|D|2000|FIN|26
+Jesse Vuorela|D|2002|FIN|26
+Mikey Bergmann|F|2007|DEN|28
+Anders Biel|F|2001|DEN|26
+Casey Cassilver|F|2008|CAN|-
+Victor Gade|F|2004|DEN|26
+Mathias Hansen|F|2001|DEN|26
+Matthew Kopperud|F|1999|USA|26
+Nikolaj Krag-Christensen|F|1998|DEN|28
+Joonas Niemelä|F|1997|FIN|26
+Philip Rafnsson|F|2003|SWE|26
+Lukas Scheffmann|F|2005|DEN|26
+Sebastian Stromstad|F|2006|DEN|26
+Christian Thunbo|F|2001|DEN|26
+@Rungsted Seier Capital
+Tobias Gjedved Vilykke|G|2005|DEN|26
+David Grubak|G|2000|DEN|26
+Anton Als|D|2004|DEN|26
+Tim Daly|D|1992|CAN|26
+Viggo Damgaard|D|2006|DEN|26
+Dennis Fröland|D|1992|SWE|26
+Jacob Gammelgaard|D|1995|DEN|27
+James Bigum Johansen|D|2009|DEN|27
+Jeppe Urup Mogensen|D|1999|DEN|26
+Tim Welin|D|2002|SWE|26
+Oliver Vincent Wendelboe-Pedersen|D|2007|DEN|-
+Valdemar Ahlberg|F|1998|DEN|26
+Filips Buncis|F|1997|LAT|26
+Ludvig Elvenes|F|1996|SWE|28
+Christian Lindholt Hartmann|F|2007|DEN|27
+Alex Haunstoft|F|2002|DEN|26
+Valdemar Hull|F|2005|SUI|26
+Filip Karlsson|F|1996|SWE|26
+Bryce Kindopp|F|1999|CAN|26
+Olle Liss|F|1992|SWE|27
+Andreas Nielsson|F|2003|DEN|26
+Gustav Olhaver|F|1997|SWE|26
+Andreas Konrad Ragoczy|F|2008|DEN|-
+Theodore True|F|2008|DEN|-
+@Aalborg Pirates
+Frederik Bech|G|2008|DEN|-
+Edvin Olofsson|G|1998|SWE|26
+Kristers Steinbergs|G|2005|DEN|26
+Nikolaj Carstensen|D|1996|DEN|26
+Niklas Folin|D|1994|SWE|26
+Lucas Kjelgaard Larsen|D|2008|DEN|27
+Alexander Lindelöf|D|1996|SWE|26
+Albin Lindgren|D|1995|SWE|-
+Frederik Rundh|D|2007|DEN|26
+Jonas Wilquin|D|2000|DEN|-
+Alexander Younan|D|1997|SWE|26
+Lucas Andersen|F|1999|DEN|26
+Magnus Boesen|F|2003|DEN|-
+Tor Ulrik Bolther Rasmussen|F|2004|DEN|26
+Sebastian Brinkman|F|1997|DEN|26
+Darien Craighead|F|1997|CAN|26
+Casey Dornbach|F|1997|USA|26
+Eric Engstrand|F|2000|SWE|26
+Andreas Grundtvig|F|1999|DEN|26
+Julian Jakobsen|F|1987|DEN|26
+Kirill Kabanov|F|1992|RUS|26
+Jeppe Jul Korsgaard|F|1997|DEN|26
+Oskar Kvist|F|2001|SWE|26
+Tobias Ladehoff|F|1997|DEN|26
+Gustav Nørgaard|F|2006|DEN|26
+Magnus Nørgaard Andersen|F|2009|DEN|-
+Kim Rosdahl|F|1996|SWE|26
+Thomas Spelling|F|1993|DEN|26
+@Frederikshavn White Hawks
+Marcus Bjorn|G|2003|DEN|-
+Lukáš Pařík|G|2001|CZE|-
+Adam Vay|G|1994|HUN|-
+Jesper Bank-Olesen|D|2006|DEN|-
+Oliver Gatz-Nielsen|D|1998|DEN|-
+Anthon Hoeg|D|2009|DEN|-
+Christian Mieritz|D|1997|DEN|-
+Gustav Nielsen|D|1999|DEN|-
+Louis Roehl|D|1998|USA|-
+Anton Stenbakken|D|2004|DEN|-
+Santeri Suistio|D|1998|FIN|-
+Magnus Bertelsen|F|2007|DEN|-
+Mikkel Bertelsen|F|2000|DEN|-
+Elias Borup-Olsen|F|2007|DEN|-
+Johannes Borup-Olsen|F|2005|DEN|-
+Christopher Frederiksen|F|1994|DEN|-
+Frank Gymer|F|1996|FIN|-
+Aleksi Halme|F|1999|FIN|-
+Mikkel Jensen|F|2001|DEN|-
+Atte Karppinen|F|1998|FIN|-
+Ryan Olsen|F|1994|CAN|-
+Gustav Reinert|F|2007|DEN|-
+Leo Ring|F|2001|FIN|-
+Chris Rubenach|F|2001|DEN|-
+Albert Schioldan|F|2005|DEN|-
+Mikkel Skov|F|2005|DEN|-
