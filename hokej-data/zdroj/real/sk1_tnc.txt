@@ -15,7 +15,6 @@
 0|Samuel Nikmon|D|2006|SVK|L|0|0|0|
 26|Travis Barron|C|1998|CAN|L|17|7|3|
 92|Milos Bubela|C|1992|SVK|R|32|8|4|
-71|Roberts Bukarts|LW|1990|LAT|R|0|0|0|
 71|Colin Campbell|C|1991|CAN|R|0|0|0|
 4|Jaedon Descheneau|RW|1995|CAN|R|65|33|32|
 11|Tomas Dudas|LW|2004|SVK|L|32|0|2|

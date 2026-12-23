@@ -239,6 +239,7 @@ Tim Schütz|F|2006|GER|26
 C.J. Suess|F|1994|USA|26
 Phil Varone|F|1990|CAN|26
 Alexander Weiß|F|1987|GER|26
+Kyle Rau|F|1992|USA|26
 @Grizzlys Wolfsburg
 Dustin Strahlmeier|G|1992|GER|26
 Hannibal Weitzmann|G|1995|GER|26
@@ -269,7 +270,6 @@ Sven Ziegler|F|1994|GER|26
 @Löwen Frankfurt
 Cody Brenner|G|1997|GER|26
 Adam Scheel|G|1999|USA|28
-Nico Pertuch|G|2005|GER|27
 Konrad Abeltshauser|D|1992|GER|26
 Linus Fröberg|D|1993|SWE|26
 Michael Joyaux|D|1997|USA|26
@@ -293,3 +293,4 @@ Eric Uba|F|2000|CAN|27
 Dominik Uher|F|1992|CZE|27
 Austin Wagner|F|1997|CAN|26
 Matthew Wedman|F|1999|CAN|26
+Baran Cicek|G|2006|GER|26

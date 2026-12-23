@@ -30,3 +30,4 @@
 28|Daniel Spratek|C|1997|CZE|L|6|1|1|
 9|Lev Stasiuk|F|2005|UKR|R|17|0|2|
 7|Matus Zemko|C|2002|SVK|R|22|8|12|
+91|Jakub Uram|C|2000|SVK|L|0|0|0|

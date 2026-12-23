@@ -13,7 +13,6 @@
 0|Martin Izák|F|2005|CZE|L|58|4|10|
 0|Mikulas Jencovsky|RW|2003|CZE|L|82|46|51|
 0|Filip Kriz|F|2004|CZE|L|25|10|17|
-0|Ondrej Pesek|F|2004|CZE|R|21|5|4|
 0|Frantisek Pospisil|F|2006|CZE|L|0|0|0|
 0|Ondrej Postl|C|2004|CZE|R|22|6|10|
 0|David Putz|C|2003|CZE|R|21|7|5|

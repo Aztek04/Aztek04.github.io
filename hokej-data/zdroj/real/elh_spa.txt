@@ -34,3 +34,4 @@
 34|Michael Špaček|C|1997|CZE|R|115|40|59|I
 18|Petr Ton|LW|2002|CZE|L|35|4|2|
 93|Kristian Vesalainen|LW|1999|FIN|L|46|7|6|
+22|Brendan Lemieux|LW|1996|CAN|L|0|0|0|

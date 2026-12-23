@@ -84,7 +84,6 @@ Samuel Tremblay|F|1995|CAN|-
 Branden Troock|F|1994|CAN|-
 @Bloomington Bison
 Jason Grande|G|1999|USA|-
-Isaac Poulter|G|2001|CAN|-
 Mark Sinclair|G|1996|CAN|-
 Alex Worthington|G|2005|CAN|-
 Brenden Datema|D|1999|USA|-
@@ -676,7 +675,6 @@ Andrew Stacey|D|2003|USA|-
 Cooper Zech|D|1998|USA|-
 Tag Bertuzzi|F|2001|CAN|-
 Sam Craggs|F|1997|USA|-
-Reilly Funk|F|2000|CAN|-
 Kyle Gaffney|F|2001|USA|-
 Jaden Grant|F|2002|USA|-
 Brandon Hawkins|F|1994|USA|-
@@ -688,6 +686,7 @@ Quinn Preston|F|1997|USA|-
 Chris Terry|F|1989|CAN|-
 Garrett Van Wyhe|F|1997|USA|-
 John Waldron|F|2002|USA|-
+Reilly Funk|F|2000|CAN|-
 @Trenton Ironhawks
 Henrik Tikkanen|G|2000|FIN|-
 Aaron Trotter|G|2001|CAN|-

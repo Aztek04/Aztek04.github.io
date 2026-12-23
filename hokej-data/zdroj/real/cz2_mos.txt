@@ -27,3 +27,5 @@
 18|Jaroslav Simecek|C|1995|CZE|L|159|75|127|
 10|Michal Simon|RW|2002|CZE|R|62|29|18|
 0|Stepan Turek|F|2001|CZE|R|19|3|7|
+0|Krystof Pejchal|C|2001|CZE|L|14|2|1|
+10|Tadeáš Pejchal|D|1998|CZE|L|90|11|41|

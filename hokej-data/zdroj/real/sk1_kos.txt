@@ -7,7 +7,6 @@
 18|Radek Deyl|D|1989|SVK|L|564|22|110|
 4|Leo Eperjesi|D|2005|SVK|L|20|1|5|
 8|Marek Hudec|D|1994|SVK|L|0|0|0|
-39|Rayen Petrovický|D|2002|SVK|L|0|0|0|L
 44|Mislav Rosandic|D|1995|SVK|L|106|8|65|A
 71|Eduard Sedivy|D|1992|SVK|L|475|34|135|
 37|David Stancik|D|2008|SVK|L|0|0|0|

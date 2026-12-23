@@ -54,10 +54,10 @@ Vinzenz Rohrer|F|2004|AUT|-
 Sven Senteler|F|1992|SUI|28
 Tomas Tatar|F|1990|SVK|27
 Andreas Wingerli|F|1997|SWE|27
+Juho Markkanen|G|2002|FIN|28
 @SC Bern
 Connor Hughes|G|1996|CAN|30
 Christof von Burg|G|2000|SUI|29
-Sandro Zurkirchen|G|1990|SUI|26
 Nic Balestra|D|2005|SUI|29
 Davyd Barandun|D|2000|SUI|28
 Rodwin Dionicio|D|2004|SUI|28
@@ -85,7 +85,6 @@ Fabian Ritzmann|F|2002|SUI|27
 Dario Rohrbach|F|1998|SUI|29
 Tristan Scherwey|F|1991|SUI|26
 @HC Ambrì-Piotta
-Nassim Jaafri-Hayani|G|2005|SUI|28
 Gilles Senn|G|1996|SUI|27
 Philip Wüthrich|G|1998|SUI|29
 Luc Bachmann|D|2005|SUI|26
@@ -257,6 +256,7 @@ Joël Vermin|F|1992|SUI|26
 Jamie Villard|F|2006|SUI|27
 Manuel von Rohr|F|2007|SUI|27
 Dominic Zwerger|F|1996|AUT|29
+Sandro Zurkirchen|G|1990|SUI|26
 @EHC Kloten
 Reto Berra|G|1987|SUI|27
 Davide Fadani|G|2001|ITA|29

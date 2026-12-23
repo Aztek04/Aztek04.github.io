@@ -228,6 +228,8 @@ Samuli Ratinen|F|1998|FIN|27
 Tim Söderlund|F|1998|SWE|26
 Tommi Tikka|F|1995|FIN|26
 Henrik Törnqvist|F|1996|SWE|26
+Maxime Fortier|F|1997|CAN|27
+Tomi Leppänen|D|2003|FIN|-
 @Sport
 Masi Härkönen|G|2006|FIN|27
 Valtteri Kivimäki|G|2006|FIN|-
@@ -345,6 +347,7 @@ Lauri Sinivuori|F|2006|FIN|26
 Jere Somervuori|F|2007|FIN|26
 Anttoni Uronen|F|2008|FIN|27
 Lassi Vanhatalo|F|1998|FIN|27
+Max Väyrynen|G|2002|FIN|27
 @KalPa
 Rasmus Korhonen|G|2002|FIN|27
 Stefanos Lekkas|G|1996|USA|27

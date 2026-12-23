@@ -26,3 +26,4 @@
 73|Viggo Nordlund|LW|2006|SWE|L|0|0|0|
 9|Victor Stjernborg|C|2003|SWE|L|0|0|0|
 72|Oskar Vuollet|LW|2005|SWE|L|0|0|0|
+41|Jaroslav Halák|G|1985|SVK|L|0|0|0|

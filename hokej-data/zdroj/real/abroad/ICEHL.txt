@@ -149,6 +149,7 @@ Senna Peeters|F|2002|AUT|26
 Marco Richter|F|1995|AUT|26
 Linden Vey|F|1991|CAN|26
 Leon Wallner|F|2002|AUT|26
+Matteo Gennaro|F|1997|ITA|-
 @Villacher SV
 Joe Cannata|G|1990|USA|26
 René Swette|G|1988|AUT|26
@@ -267,6 +268,5 @@ Guus van Nes|F|1997|NED|27
 Nikolaus Rock|F|2006|AUT|27
 Jesse Seppälä|F|2002|FIN|27
 Noah Serdachny|F|2003|CAN|27
-Kristaps Skrastins|F|2001|LAT|27
 Max Stiegler|F|2004|AUT|27
 Leo Woborsky|F|2004|AUT|27

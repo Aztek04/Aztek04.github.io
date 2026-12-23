@@ -10,7 +10,6 @@ Braeden Cootes|F|2007|CAN|-
 Trey Fix-Wolansky|F|1999|CAN|-
 Kirill Kudryavtsev|D|2004|RUS|-
 Kole Lind|F|1998|CAN|-
-Victor Mancini|D|2002|USA|-
 Ty Mueller|F|2003|CAN|-
 Sawyer Mynio|D|2005|CAN|-
 Riley Patterson|F|2006|CAN|-
@@ -54,9 +53,7 @@ Austin Roest|F|2004|CAN|-
 Aku Räty|F|2001|FIN|-
 Josh Samanski|F|2002|GER|-
 Matthew Savoie|F|2004|CAN|-
-Brady Stonehouse|F|2004|CAN|-
 Simon Tassy|F|2001|CAN|-
-Eduards Tralmaks|F|1997|LAT|-
 Tyler Tullio|F|2002|CAN|-
 @Belleville Senators
 Matthew Andonovski|D|2005|CAN|-
@@ -67,12 +64,10 @@ Tyler Boucher|F|2003|USA|-
 Xavier Bourgault|F|2003|CAN|-
 Shane Bowers|F|1999|CAN|-
 Philippe Daoust|F|2002|CAN|-
-Jorian Donovan|D|2004|CAN|-
 Mark Duarte|F|2002|CAN|-
 Gabriel Eliasson|D|2006|SWE|-
 Luke Ellinas|F|2006|CAN|-
 Kasper Halttunen|F|2005|FIN|-
-Tomas Hamara|D|2004|CZE|-
 Scott Harrington|D|1993|CAN|-
 Jonas Johansson|G|1995|SWE|-
 Christian Kyrou|D|2003|CAN|-
@@ -84,6 +79,7 @@ Kevin Reidler|G|2004|SWE|-
 Ryan Suzuki|F|2001|CAN|-
 Philip Tomasino|F|2001|CAN|-
 Djibril Toure|D|2003|CAN|-
+Jorian Donovan|D|2004|CAN|-
 @Calgary Wranglers
 Kent Anderson|D|2004|CAN|-
 Andrew Basha|F|2005|CAN|-
@@ -109,6 +105,7 @@ Abram Wiebe|D|2003|CAN|-
 Carter Wilkie|F|2000|CAN|-
 Kirill Zarubin|G|2005|RUS|-
 Connor Zary|F|2001|CAN|-
+Brayden Pachal|D|1999|CAN|-
 @Chicago Wolves
 Cayden Primeau|G|1999|USA|-
 Zach Sawchenko|G|1997|CAN|-
@@ -196,7 +193,6 @@ Christian Wolanin|D|1995|USA|-
 Jon-Randall Avon|F|2004|CAN|-
 Lukas Dragicevic|D|2005|CAN|-
 Jagger Firkus|F|2004|CAN|-
-Oscar Fisker Molgaard|F|2005|DEN|-
 Kaden Hammell|D|2005|CAN|-
 John Hayden|F|1996|USA|-
 Tyson Jugnauth|D|2004|CAN|-
@@ -209,13 +205,13 @@ Jakov Novak|F|1999|CAN|-
 Jani Nyman|F|2005|FIN|-
 Gustav Olofsson|D|1995|SWE|-
 Victor Ostman|G|2001|FIN|-
-Ville Ottavainen|D|2003|FIN|-
 Caden Price|D|2006|CAN|-
 Carson Rehkopf|F|2005|CAN|-
 Lleyton Roed|F|2003|USA|-
 Eduard Sale|F|2005|CZE|-
 Mitchell Stephens|F|1997|CAN|-
 Charlie Wright|D|2004|CAN|-
+Oscar Fisker Molgaard|F|2005|DEN|-
 @Grand Rapids Griffins
 Trey Augustine|G|2005|USA|-
 Carter Gylander|G|2001|CAN|-
@@ -244,7 +240,6 @@ Wilmer Skoog|F|1999|SWE|-
 Chase Stillman|F|2003|CAN|-
 @Hamilton Hammers
 Ryan Fanti|G|1999|CAN|-
-Joshua Kotai|G|2003|CAN|-
 Vítek Vaněček|G|1996|CZE|-
 Kashawn Aitcheson|D|2006|CAN|-
 Ethan Bear|D|1997|CAN|-
@@ -266,7 +261,6 @@ Alex Jefferies|F|2001|USA|-
 Daylan Kuefler|F|2002|CAN|-
 Joey Larson|F|2001|USA|-
 Matt Luff|F|1997|CAN|-
-Kyle MacLean|F|1999|USA|-
 Calum Ritchie|F|2005|CAN|-
 Antonio Stranges|F|2002|USA|-
 Cam Thiesing|F|2001|USA|-
@@ -285,7 +279,6 @@ Justin Holl|D|1992|USA|-
 Lynden Lakovic|F|2007|CAN|-
 Jacob MacDonald|D|1993|USA|-
 Eriks Mateiko|F|2006|LAT|-
-Jon McDonald|D|1998|USA|-
 Dylan McIlrath|D|1992|CAN|-
 Leon Muggli|D|2006|SUI|-
 Theodor Niederbach|F|2002|SWE|-
@@ -308,7 +301,6 @@ Justin Dowling|F|1990|CAN|-
 Drew Fortescue|D|2005|USA|-
 Ethan Frisch|D|2000|USA|-
 Liam Greentree|F|2006|CAN|-
-Vincent Iorio|D|2002|CAN|-
 Zakary Karpa|F|2002|USA|-
 Anthony Kehrer|D|2002|CAN|-
 Jack Kopacka|F|1998|USA|-
@@ -324,6 +316,9 @@ Carey Terrance|F|2005|USA|-
 Callum Tung|G|2003|CAN|-
 Urho Vaakanainen|D|1999|FIN|-
 Lucas Vanroboys|F|1999|CAN|-
+Victor Mancini|D|2002|USA|-
+Glenn Gawdin|F|1997|CAN|-
+Anton Blidh|F|1995|SWE|-
 @Henderson Silver Knights
 Mathieu Cataford|F|2005|CAN|-
 Jeremy Davies|D|1997|CAN|-
@@ -364,11 +359,9 @@ Jack Peart|D|2003|USA|-
 Roman Schmidt|D|2003|USA|-
 Joey Anderson|F|1998|USA|-
 Caedan Bankier|F|2003|CAN|-
-Dylan Gambrell|F|1996|USA|-
 Hunter Haight|F|2004|CAN|-
 Riley Heidt|F|2005|CAN|-
 Jagger Joshua|F|1999|USA|-
-Arthur Kaliyev|F|2001|USA|-
 Riley Kidney|F|2003|CAN|-
 Justin Kirkland|F|1996|CAN|-
 Drew Kuzma|F|2002|CAN|-
@@ -377,7 +370,8 @@ Bradley Marek|F|2000|USA|-
 Nick Rhéaume|F|2002|CAN|-
 Mason Shaw|F|1998|CAN|-
 Braidan Simmons-Fischer|F|2002|USA|-
-Charlie Stramel|F|2004|USA|-
+Arthur Kaliyev|F|2001|USA|-
+Dylan Gambrell|F|1996|USA|-
 @Laval Rocket
 Kaapo Kähkönen|G|1996|FIN|-
 Kevin Mandolese|G|2000|CAN|-
@@ -400,7 +394,6 @@ Jared Davidson|F|2002|CAN|-
 Pierrick Dubé|F|2001|FRA|-
 Jacob Frasca|F|2003|CAN|-
 Jordan Frasca|F|2001|CAN|-
-Reilly Funk|F|2000|CAN|-
 Alexander Legkov|F|2004|RUS|-
 Hunter McKown|F|2002|USA|-
 Filip Mesar|F|2004|SVK|-
@@ -409,6 +402,8 @@ Sasha Pastujov|F|2003|USA|-
 Samuel Poulin|F|2001|CAN|-
 Xavier Simoneau|F|2001|CAN|-
 Tyler Thorpe|F|2005|CAN|-
+Adam Engstrom|D|2003|SWE|-
+Florian Xhekaj|F|2004|CAN|-
 @Lehigh Valley Phantoms
 Zach Aston-Reese|F|1994|USA|-
 Carson Bantle|F|2002|USA|-
@@ -424,7 +419,6 @@ Helge Grans|D|2002|SWE|-
 Jonathan Gruden|F|2000|USA|-
 Carl Grundström|F|1998|SWE|-
 Danila Klimovich|F|2003|BLR|-
-Aleksei Kolosov|G|2002|BLR|-
 Jett Luchanko|F|2006|CAN|-
 Owen McLaughlin|F|2003|USA|-
 Ty Murchison|D|2003|USA|-
@@ -437,10 +431,9 @@ Riley Thompson|F|2002|CAN|-
 Garrett Wilson|F|1991|CAN|-
 Zayde Wisdom|F|2002|CAN|-
 Cooper Wylie|D|2001|USA|-
+Erik Portillo|G|2000|SWE|-
 @Manitoba Moose
-Domenic DiVincentiis|G|2004|CAN|-
 Thomas Milic|G|2003|CAN|-
-Isaac Poulter|G|2001|CAN|-
 Dawson Barteaux|D|2000|CAN|-
 Garrett Brown|D|2004|USA|-
 Alfons Freij|D|2006|SWE|-
@@ -463,6 +456,8 @@ Fabian Wagner|F|2004|SWE|-
 Lucas Wahlin|F|2001|USA|-
 Kieron Walton|F|2006|CAN|-
 Chase Yoder|F|2002|USA|-
+Isaac Poulter|G|2001|CAN|-
+Brayden Yager|F|2005|CAN|-
 @Milwaukee Admirals
 Matt Murray|G|1998|CAN|-
 Isak Posch|G|2002|SWE|-
@@ -497,7 +492,6 @@ Henry Brzustewicz|D|2007|USA|-
 Kenny Connors|F|2003|USA|-
 Jacob Doty|F|1993|USA|-
 Jakub Dvorak|D|2005|CZE|-
-Carter George|G|2006|CAN|-
 Cole Guttman|F|1999|USA|-
 Joe Hicketts|D|1996|CAN|-
 Jack Hughes|F|2003|USA|-
@@ -510,7 +504,6 @@ Jack Millar|D|2001|USA|-
 Lane Pederson|F|1997|CAN|-
 Scott Perunovich|D|1998|USA|-
 Francesco Pinelli|F|2003|CAN|-
-Erik Portillo|G|2000|SWE|-
 Otto Salin|D|2004|FIN|-
 Grant Slukynsky|F|2002|USA|-
 Hampton Slukynsky|G|2005|USA|-
@@ -525,7 +518,6 @@ Tobie Bisson|D|1997|CAN|-
 Ty Gallagher|D|2003|USA|-
 Maxence Guénette|D|2001|CAN|-
 Loke Johansson|D|2005|SWE|-
-Henri Jokiharju|D|1999|FIN|-
 Chris Ortiz|D|2001|CAN|-
 Billy Sweezey|D|1996|USA|-
 Joey Abate|F|1998|USA|-
@@ -543,8 +535,8 @@ Dans Ločmelis|F|2004|LAT|-
 Navrin Mutter|F|2001|CAN|-
 Lukas Reichel|F|2002|GER|-
 Jake Schmaltz|F|2001|USA|-
-Alex Steeves|F|1999|USA|-
 Kalle Väisänen|F|2003|FIN|-
+Alex Steeves|F|1999|USA|-
 @Rochester Americans
 Talyn Boyko|G|2002|CAN|-
 Matt Villalta|G|1999|CAN|-
@@ -564,7 +556,6 @@ Trevor Kuntar|F|2001|USA|-
 Aidan McDonough|F|1999|USA|-
 Carson Meyer|F|1997|USA|-
 Matthew Peca|F|1993|CAN|-
-Jason Polin|F|1999|USA|-
 Jake Richard|F|2004|USA|-
 Redmond Savage|F|2003|USA|-
 Conor Sheary|F|1992|USA|-
@@ -573,7 +564,6 @@ Brendan Warren|F|1997|USA|-
 @Rockford IceHogs
 Stanislav Berezhnoy|G|2003|RUS|-
 Adam Gajan|G|2004|SVK|-
-Spencer Martin|G|1995|CAN|-
 Dylan Anhorn|D|1999|CAN|-
 Ashton Cumby|D|2005|CAN|-
 Cavan Fitzgerald|D|1996|CAN|-
@@ -597,6 +587,7 @@ Brett Seney|F|1996|CAN|-
 A.J. Spellacy|F|2006|USA|-
 Dominic Toninato|F|1994|USA|-
 Marek Vanacker|F|2006|CAN|-
+Landon Slaggert|F|2002|USA|-
 @San Diego Gulls
 Laurent Brossoit|G|1993|CAN|-
 Damian Clara|G|2005|ITA|-
@@ -624,7 +615,6 @@ Dylan Roobroeck|F|2004|CAN|-
 Herman Träff|F|2005|SWE|-
 Anton Wahlberg|F|2005|SWE|-
 @San Jose Barracuda
-Eric Comrie|G|1995|CAN|-
 Kyle Keyser|G|1999|USA|-
 Ilya Samsonov|G|1997|RUS|-
 Jake Boltmann|D|2001|USA|-
@@ -666,8 +656,6 @@ Marc-Andre Gaudet|D|2003|CAN|-
 Adam Jiříček|D|2006|CZE|-
 Theo Lindstein|D|2005|SWE|-
 Colin Ralph|D|2005|USA|-
-Calle Rosén|D|1994|SWE|-
-Tyler Tucker|D|2000|CAN|-
 Justin Carbonneau|F|2006|CAN|-
 Zach Dean|F|2003|CAN|-
 Dalibor Dvorský|F|2005|SVK|-
@@ -682,7 +670,7 @@ Nikita Susuyev|F|2005|RUS|-
 Félix Trudeau|F|2002|CAN|-
 T.J. Tynan|F|1992|USA|-
 Chris Wagner|F|1991|USA|-
-Nathan Walker|F|1994|AUS|-
+Calle Rosén|D|1994|SWE|-
 @Syracuse Crunch
 Olivier Rodrigue|G|2000|CAN|-
 Mads Søgaard|G|2000|DEN|-
@@ -695,7 +683,6 @@ Matteo Pietroniro|D|1998|USA|-
 Steven Santini|D|1995|USA|-
 Jarred Tinordi|D|1992|USA|-
 Zach Uens|D|2001|CAN|-
-Nick Abruzzese|F|1999|USA|-
 Tristan Allard|F|2002|CAN|-
 Clark Bishop|F|1996|CAN|-
 Elliot Desnoyers|F|2002|CAN|-
@@ -710,6 +697,8 @@ Connor Kurth|F|2003|USA|-
 Milo Roelens|F|2003|CAN|-
 Noah Steen|F|2004|NOR|-
 Gabriel Szturc|F|2003|CZE|-
+Jakob Pelletier|F|2001|CAN|-
+Nick Abruzzese|F|1999|USA|-
 @Texas Stars
 Eli Billing|G|1997|CAN|-
 Nick Gingold|G|2005|USA|-
@@ -735,7 +724,6 @@ Curtis McKenzie|F|1991|CAN|-
 Charlie Paquette|F|2005|CAN|-
 Ellis Rickwood|F|2002|CAN|-
 Harrison Scott|F|2000|USA|-
-Matthew Seminoff|F|2003|CAN|-
 Mike Sgarbossa|F|1992|CAN|-
 Artem Shlaine|F|2002|USA|-
 @Toronto Marlies
@@ -818,6 +806,10 @@ Cristophe Tellier|F|2000|CAN|-
 Riley Tufte|F|1998|USA|-
 Colin White|F|1997|USA|-
 Jeremy Wilmer|F|2003|USA|-
+Lenni Hameenaho|F|2004|FIN|-
+Ethan Edwards|D|2002|CAN|-
+Ben Steeves|F|2002|USA|-
+Marc McLaughlin|F|1999|USA|-
 @Wilkes-Barre/Scranton Penguins
 Joel Blomqvist|G|2002|FIN|-
 Gabriel D'Aigle|G|2006|CAN|-
@@ -830,9 +822,7 @@ Phil Kemp|D|1999|USA|-
 Jake Livanavage|D|2004|USA|-
 Maleek McGowan|D|2005|CAN|-
 Owen Pickering|D|2004|CAN|-
-Chase Pietila|D|2004|USA|-
 Broten Sabo|D|2002|USA|-
-Ilya Solovyov|D|2000|BLR|-
 Tristan Broz|F|2002|USA|-
 Lucas Ciona|F|2003|CAN|-
 Brayden Edwards|F|2004|CAN|-
@@ -848,7 +838,8 @@ Hugh McGing|F|1998|USA|-
 Oliver Okuliar|F|2000|SVK|-
 Daniel Russell|F|2001|USA|-
 Tiernan Shoudy|F|2002|USA|-
-Bill Zonnon|F|2006|CAN|-
+Brady Stonehouse|F|2004|CAN|-
+Ilya Solovyov|D|2000|BLR|-
 @Charlotte Checkers
 Cooper Black|G|2001|USA|-
 Kirill Gerasimyuk|G|2003|RUS|-

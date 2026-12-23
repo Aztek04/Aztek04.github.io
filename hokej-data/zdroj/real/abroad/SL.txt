@@ -1,5 +1,4 @@
 @EHC Visp
-Juho Markkanen|G|2002|FIN|28
 Matia Nico Birchler|G|2007|SUI|-
 Daniel Eigenmann|D|1992|SUI|26
 Marco Forrer|D|1996|SUI|27

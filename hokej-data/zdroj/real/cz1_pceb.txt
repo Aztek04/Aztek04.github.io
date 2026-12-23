@@ -22,7 +22,6 @@
 98|Denis Kusý|LW|1997|CZE|R|25|7|12|
 67|Vít Macek|LW|2007|CZE|L|35|12|3|
 4|Dominik Pavlata|C|2004|CZE|L|141|13|16|
-62|Matěj Pekař|C|2000|CZE|L|37|10|14|
 86|Michal Pochobradský|C|1999|CZE|L|179|32|31|
 61|Daniel Rákos|C|1987|CZE|L|185|44|89|A
 25|Tomas Rolinek|F|2007|CZE|L|28|4|7|

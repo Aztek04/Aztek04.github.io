@@ -19,7 +19,7 @@ Dominik Hrnicko|1995|27/28
 Tadeas Kaluzik|2005|28/29
 Robin Kaplan|2002|26/27+1
 Martin Kaut|1999|33/34
-Milos Kelemen|1999|29/30
+Milos Kelemen|1999|31/32
 Jachym Kondelik|1999|29/30
 Melichar Kovar|2009|-
 Jakub Lauko|2000|27/28
@@ -31,7 +31,7 @@ Patrik Poulicek|1993|26/27
 Tomas Rolinek|2007|26/27
 Lukas Sedlak|1993|29/30
 Jiri Smejkal|1996|28/29
-Vladimír Sobotka|1987|26/27
+Vladimír Sobotka|1987|27/28
 Matej Stransky|1993|29/30
 David Tomasek|1996|30/31
 Matus Valek|2009|27/28+1

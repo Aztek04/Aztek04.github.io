@@ -26,5 +26,4 @@
 71|Rene Svitana|C|1999|SVK|L|0|0|0|
 13|Ivan Teltsov|F|2003|RUS|R|0|0|0|
 16|Adam Tuzinsky|C|1996|SVK|L|0|0|0|
-91|Jakub Uram|C|2000|SVK|L|0|0|0|
 12|Filip Vlcko|F|2006|SVK|L|0|0|0|

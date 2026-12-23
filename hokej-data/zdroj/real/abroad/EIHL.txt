@@ -51,6 +51,7 @@ Spencer Naas|F|1995|USA|26
 Zach O'Brien|F|1992|CAN|26
 Chase Pearson|F|1997|USA|26
 Miikka Pitkänen|F|1996|FIN|26
+Jayden Lee|D|2001|CAN|26
 @Sheffield Steelers
 Lucas Brine|G|2002|GBR|26
 Matthew Greenfield|G|1995|USA|27

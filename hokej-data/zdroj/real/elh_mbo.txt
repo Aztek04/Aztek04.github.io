@@ -23,7 +23,6 @@
 16|Dávid Gríger|F|1994|SVK|R|54|14|11|
 17|Tomáš Hyka|F|1993|CZE|R|152|43|58|L
 77|Steven Jandric|F|1997|CAN|L|26|3|6|
-81|Radek Koblížek|F|1997|CZE|R|32|2|5|
 19|Patrik Král|F|2006|CZE|L|14|0|1|
 94|Jakub Lichtág|F|2002|CZE|L|78|6|8|
 10|Vojtěch Málínek|F|2004|CZE|L|72|2|3|
@@ -33,3 +32,4 @@
 28|Pavol Skalický|F|1995|SVK|R|278|62|89|
 49|Jan Závora|F|2002|CZE|R|174|7|8|
 22|Kristers Zvagulis|F|2004|LAT|L|17|1|0|
+12|Matěj Pekař|C|2000|CZE|L|11|2|1|

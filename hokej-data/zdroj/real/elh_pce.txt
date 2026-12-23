@@ -25,7 +25,6 @@
 94|Jakub Lauko|C|2000|CZE|L|50|12|13|
 89|Jan Mandát|C|1995|CZE|L|336|67|69|
 92|Tomáš Nosek|LW|1992|CZE|L|182|41|54|
-12|Matěj Pekař|C|2000|CZE|L|11|2|1|
 44|Patrik Poulíček|C|1993|CZE|L|587|81|91|
 23|Lukáš Sedlák|C|1993|CZE|L|175|76|103|
 96|Jiří Smejkal|LW|1996|CZE|L|93|34|39|

@@ -29,3 +29,5 @@
 93|Tristen Robins|C|2001|CAN|R|47|18|17|
 19|Martin Ryšavý|LW|2003|CZE|L|57|7|4|L
 21|Samuel Vigneault|C|1995|CAN|L|67|16|21|
+81|Radek Koblížek|F|1997|CZE|R|32|2|5|
+0|Eduards Tralmaks|F|1997|LAT||0|0|0|

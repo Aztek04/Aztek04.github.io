@@ -9,7 +9,7 @@
 64|Patrik Koch|D|1996|SVK|L|93|4|19|
 52|Martin Marinčin|D|1992|SVK|L|246|18|56|A I
 6|David Musil|D|1993|CZE|L|363|12|57|
-39|Rayen Petrovický|D|2002|SVK|L|0|0|0|L
+39|Rayen Petrovický|D|2002|SVK|L|0|0|0|
 3|Matěj Prčík|D|2004|CZE|L|0|0|0|
 72|Pavel Průšek|D|2006|CZE|L|7|0|0|
 24|Filip Pyrochta|D|1996|CZE|L|23|5|5|

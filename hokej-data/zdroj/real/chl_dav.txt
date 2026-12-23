@@ -19,9 +19,7 @@
 93|Yannick Frehner|RW|1998|SUI|R|0|0|0|
 17|Ken Jäger|C|1998|SUI|R|0|0|0|C
 72|Tino Kessler|C|1996|SUI|R|0|0|0|
-22|Brendan Lemieux|LW|1996|CAN|L|0|0|0|
 42|Joakim Nordström|C|1992|SWE|L|0|0|0|
-66|Valentin Nussbaumer|C|2000|SUI|L|0|0|0|
 21|Julian Parrée|C|2003|SUI|L|0|0|0|
 15|Simon Ryfors|C|1997|SWE|L|0|0|0|
 62|Harrison Schreiber|C|2001|USA|L|0|0|0|

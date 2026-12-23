@@ -29,3 +29,5 @@
 96|Noah Rod|LW|1996|SUI|L|0|0|0|C
 23|Matthew Verboon|RW|2000|SUI|L|0|0|0|
 16|Jimmy Vesey|LW|1993|USA|L|0|0|0|
+66|Valentin Nussbaumer|C|2000|SUI|L|0|0|0|
+0|Nassim Jaafri-Hayani|G|2005|SUI||0|0|0|

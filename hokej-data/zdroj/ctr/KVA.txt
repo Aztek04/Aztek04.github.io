@@ -24,3 +24,4 @@ David Stastny|1993|26/27
 Petr Tomek|2008|26/27+1
 Matyas Vana|2005|26/27
 Vojtech Vana|2006|26/27
+Kristaps Skrastiņš|2001|26/27

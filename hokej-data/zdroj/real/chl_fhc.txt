@@ -26,3 +26,4 @@
 21|Patrik Puistola|LW|2001|FIN|L|0|0|0|
 86|Erik Thorell|LW|1992|SWE|L|0|0|0|
 10|Max Westergård|LW|2007|FIN|L|0|0|0|
+0|Jon McDonald|D|1998|USA||0|0|0|

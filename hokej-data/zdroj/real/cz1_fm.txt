@@ -20,7 +20,6 @@
 96|Robin Gerych|RW|2005|CZE|R|66|2|7|
 21|Oskar Haas|C|2003|CZE|R|183|46|55|
 17|Filip Indrst|F|2000|CZE|L|23|1|2|
-14|Jakub Izacky|LW|1993|CZE|L|56|11|16|
 76|David Kofron|RW|1998|CZE|R|216|62|89|A
 28|Michal Lazovský|F|2009|SVK|L|14|0|3|L
 23|Vojtech Lednicky|LW|2001|CZE|R|23|5|7|

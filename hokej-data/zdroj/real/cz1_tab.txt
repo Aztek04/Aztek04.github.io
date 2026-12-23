@@ -7,7 +7,6 @@
 16|Vítek Benda|D|2002|CZE|L|42|0|4|
 15|Matyas Cicha|D|2005|CZE|L|55|0|5|
 42|Josef Eichler|D|2005|CZE|R|21|1|3|
-27|Filip Haman|D|1998|CZE|R|23|2|1|
 10|Tomas Hubata|D|2001|CZE|L|203|14|53|
 4|Ondrej Kachyna|D|1998|CZE|L|44|5|11|L
 93|Lukas Kriz|D|1993|CZE|L|162|17|52|

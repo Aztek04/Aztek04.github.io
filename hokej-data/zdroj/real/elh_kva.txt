@@ -25,3 +25,4 @@
 12|Petr Tomek|C|2008|CZE|L|77|20|14|
 5|Matyáš Váňa|C|2005|CZE|L|25|2|2|
 88|Vojtěch Váňa|RW|2006|CZE|L|1|0|1|
+0|Kristaps Skrastiņš|F|2001|LAT||0|0|0|

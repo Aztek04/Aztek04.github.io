@@ -32,3 +32,6 @@
 69|Roman Szturc|RW|1989|CZE|R|38|9|16|
 91|Radim Toman|RW|1999|CZE|R|213|40|55|
 0|Jakub Zduba|F|2006|CZE|L|0|0|0|
+71|Roberts Bukarts|LW|1990|LAT|R|0|0|0|
+14|Jakub Izacky|LW|1993|CZE|L|56|11|16|
+27|Filip Haman|D|1998|CZE|R|23|2|1|

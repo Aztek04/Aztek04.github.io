@@ -7,7 +7,6 @@
 44|Olivier Galipeau|D|1997|CAN|L|0|0|0|
 95|Lukas Hörl|D|2003|AUT|R|0|0|0|
 62|Wyatt Kalynuk|D|1997|CAN|L|0|0|0|
-6|Jayden Lee|D|2001|CAN|R|0|0|0|
 4|Nash Nienhuis|D|1999|CAN|L|0|0|0|
 27|Lukas Pilö|D|1999|SWE|R|0|0|0|
 22|Dennis Robertson|D|1991|CAN|L|0|0|0|

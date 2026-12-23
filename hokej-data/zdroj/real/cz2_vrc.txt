@@ -25,7 +25,6 @@
 0|Ondrej Kopecky|F|2006|CZE|R|23|1|4|
 78|Filip Krsek|F|1999|CZE|L|155|62|47|
 0|Michal Machac|C|1999|CZE|L|128|27|43|
-0|Tomas Nezbeda|F|1998|CZE|L|32|4|6|
 0|Ondrej Pavelka|F|2008|CZE|L|10|1|1|L
 0|Radek Pilny|F|2002|CZE|L|3|2|1|
 96|Radim Slaicher|F|2002|CZE|L|194|28|49|
@@ -33,3 +32,5 @@
 0|Patrik Urban|C|1993|CZE|L|378|123|252|
 0|Milan Valasek|RW|1992|CZE|L|21|5|6|
 0|Tomas Zeman|C|2001|CZE|R|104|24|35|
+0|Tomas Krehlik|F|2001|CZE|L|22|8|16|
+0|Dominik Dusek|F|1997|CZE|L|147|72|100|

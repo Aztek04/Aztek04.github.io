@@ -35,7 +35,6 @@ Jimi Junkkari|D|2005|FIN|-
 Jesper Kotajärvi|D|2007|FIN|-
 Ukko Kykkänen|D|2006|FIN|-
 Josi Kähkönen|D|2002|FIN|-
-Tomi Leppänen|D|2003|FIN|-
 Oskari Mikkonen|D|2001|FIN|-
 Tuomas Nissinen|D|2004|FIN|-
 Arttu Paqvalin|D|2004|FIN|-
