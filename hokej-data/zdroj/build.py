@@ -98,7 +98,22 @@ def idx(rs):
     for t, rows in (rs or {}).items():
         for r in rows: m[norm(r[1] + r[2]) + str(r[4])] = (t, r[1] + ' ' + r[2])
     return m
+def idx_ab(ab):
+    m = {}
+    for lg, teams in (ab or {}).items():
+        for t, rows in teams.items():
+            for r in rows: m[norm(r[0]) + str(r[2])] = (f'{t} ({lg})', r[0])
+    return m
 a, b = idx(old.get('rosters')), idx(out)
+# zahraniční ligy taky (jen když je starý balík obsahuje, ať první naplnění ligy nezahltí seznam)
+oa, na = idx_ab(old.get('abroad')), idx_ab(abroad)
+old_lgs = set((old.get('abroad') or {}).keys())
+for k, v in na.items():
+    if k in oa: a.setdefault(k, oa[k])
+for k, v in oa.items(): a.setdefault(k, v)
+for k, v in na.items():
+    lg = v[0].rsplit('(', 1)[-1].rstrip(')')
+    if lg in old_lgs or k in oa: b.setdefault(k, v)
 today = datetime.datetime.now().strftime('%Y-%m-%d')
 new_changes = []
 for k, (t, name) in b.items():
