@@ -1,0 +1,265 @@
+@Stavanger Oilers
+Zachary Émond|G|2000|CAN|26
+Henrik Holm|G|1990|NOR|26
+Marcus Fagerudd|D|1992|FIN|26
+Isak Hansen|D|2003|NOR|27
+Artur Kirieiev|D|2007|UKR|-
+Andreas Klavestad|D|1995|NOR|27
+Daniil Kovalenko|D|2006|LTU|27
+Case McCarthy|D|2001|USA|26
+Mattias Nørstebø|D|1995|NOR|27
+Filip Persson|D|2000|SWE|-
+Henrik Vestbø|D|2008|NOR|-
+Cliff Watson|D|1993|USA|26
+Kristian Sjødahl Østby|D|1996|NOR|27
+Peder Kyrkjeeide Øversveen|D|2005|NOR|26
+Ludwig Blomstrand|F|1993|SWE|26
+Niclas Kylevik Ekeland|F|2007|NOR|26
+Vegard Faret|F|1997|NOR|27
+Martin Gran|F|1996|NOR|26
+Anders Tangen Henriksen|F|1995|NOR|26
+Birk Hjelmås|F|2007|NOR|-
+Ludvig Hoff|F|1996|NOR|27
+Christoffer Karlsen|F|1998|NOR|27
+Snorre Wick Karlsen|F|2007|NOR|-
+Daniil Kuraiev|F|2007|UKR|-
+Johannes Løkkeberg|F|2004|NOR|26
+Linus Pettersson|F|2000|SWE|26
+Ludvig Rensfeldt|F|1992|SWE|26
+Lars Christian Rødne|F|2000|NOR|26
+André Bjelland Strandborg|F|2002|NOR|26
+Mathias Trettenes|F|1993|NOR|27
+Sjur Østbø|F|2007|NOR|-
+Elias Straume Vatne|F|2006|NOR|-
+@Vålerenga Ishockey
+Mathias Schjerpen Arnkværn|G|2003|NOR|26
+Lars Volden|G|1992|NOR|26
+Kristoffer Gunnarsson|D|1997|SWE|26
+Gabriel Koch|D|2004|NOR|26
+Henrik Larsson|D|1994|SWE|26
+Nick Leivermann|D|1998|USA|26
+Marius Määttänen|D|2007|NOR|-
+Hakon Nilsen|D|1998|NOR|26
+Gard Brady Normanseth|D|2008|NOR|-
+Daniel Bøen Rokseth|D|1991|NOR|26
+Juuso Vainio|D|1994|FIN|26
+Mikkel Christiansen|F|1992|NOR|27
+Patrik Dalen|F|2004|NOR|27
+Pontus Finstad|F|2000|NOR|27
+Leo Johansen Halmrast|F|2003|NOR|26
+Aron Jessli|F|2004|NOR|27
+Jørgen Karterud|F|1994|NOR|26
+Markus Modigs|F|1992|SWE|26
+Mats Livermore Nagell|F|2007|NOR|-
+Sondre Olden|F|1992|NOR|27
+Ken Andre Olimb|F|1989|NOR|26
+Mathis Olimb|F|1986|NOR|26
+Martin Røymark|F|1986|NOR|26
+Christian Lillestøl Torrissen|F|2004|NOR|27
+Pathrik Westerholm|F|1992|SWE|26
+Ponthus Westerholm|F|1992|SWE|26
+@Frisk Asker Ishockey
+Aron Breivold|G|2005|NOR|-
+Mitch Gillam|G|1992|CAN|-
+Alexander Anderberg|D|1997|SWE|-
+Nicolay Eiken Andresen|D|1993|NOR|-
+Anton Björkman|D|1999|SWE|-
+Charlie Callaghan|D|2002|CAN|-
+Joachim Lunde Hermansen|D|1999|NOR|-
+Christian Kåsastul|D|1997|NOR|-
+Vegard Løken|D|2009|NOR|-
+Jonas Meisingset|D|1999|NOR|-
+Nils Sunde|D|2007|NOR|-
+Patrick Ulriksen|D|1990|NOR|-
+Marcus Wigdahl Sæther|D|2008|NOR|-
+Fredrik Bjørndal|F|2002|NOR|-
+Sebastian Dyk|F|1992|SWE|-
+Nicolai Eliesen|F|2001|NOR|-
+Magnus Tveit Geheb|F|1998|NOR|-
+Felix Granath|F|2005|NOR|-
+Viktor Granholm|F|1997|NOR|-
+Hampus Gustafsson|F|1991|SWE|-
+Michael Haga|F|1992|NOR|-
+Mats Herheim|F|2007|NOR|-
+Filip Lalande|F|1999|NOR|-
+Tobias Skuterud|F|1997|NOR|-
+Thomas Valkvæ Olsen|F|1993|NOR|-
+Marcus Valkvæ Erevik|F|2004|NOR|-
+Christian Vethe Bye|F|2003|NOR|-
+Eskil Wold|F|2002|NOR|-
+Sander Wold|F|2004|NOR|-
+@Storhamar Hockey
+Leon Andrés Nereng-Olsen|G|2008|NOR|-
+Tyler Parks|G|1992|USA|-
+Theo Rooseboom De Vries|G|2000|NOR|-
+Ole Andersen|D|1999|NOR|-
+Sondre Berg|D|2008|NOR|-
+Christian Bull|D|1996|NOR|-
+Joe Gatenby|D|1997|CAN|-
+Andreas Hjelm|D|1988|SWE|-
+Amil Krupic|D|1995|SWE|-
+Jesper Martinsen Lilleberg|D|2002|NOR|-
+Mathias Papuga|D|2004|NOR|-
+Sverre Rønningen|D|2001|NOR|-
+David Andreas Aas-Larsen|F|2003|NOR|-
+Jacob Berglund|F|1991|NOR|-
+Austin Cangelosi|F|1994|USA|-
+Kenneth Gulbrandsen|F|2001|NOR|-
+Simon Hjalmarsson|F|1989|SWE|-
+Sander Dilling Hurrød|F|2000|NOR|-
+Oliver Kaatorp Nilsgård|F|2006|NOR|-
+Stian Kaltrud Nystuen|F|1996|NOR|-
+Henrik Knold|F|1996|NOR|-
+Andreas Martinsen|F|1990|NOR|-
+Linus Paulsen Morken|F|2006|NOR|-
+Martin Rønnild|F|1996|NOR|-
+Eirik Salsten|F|1994|NOR|-
+Axel Sandnes|F|2005|NOR|-
+Isac Skedung|F|1997|SWE|-
+Liam Sætre|F|2005|NOR|-
+@Lillehammer Ishockeyklubb
+Niilo Halonen|G|1998|FIN|-
+Albin Mörck|G|2001|SWE|-
+Sondre Bjerke|D|1996|NOR|-
+Mathias Despotovic Kristiansen|D|2006|NOR|-
+Viljami Juusola|D|2003|FIN|-
+Mathias Kolstad Strand|D|2004|NOR|-
+David Nilsson|D|2000|SWE|-
+Lucas Ondrcka|D|2005|NOR|-
+Roni Sevänen|D|1995|FIN|-
+Emils Skeltins|D|2005|LAT|-
+Erlend Sletmoe-Kjærnet|D|2006|NOR|-
+Robin André Soudsky|D|1996|NOR|-
+Joakim Eidsa Arnestad|F|1987|NOR|-
+Adam Bäckstrand|F|2000|SWE|-
+Eskil Bjørndal|F|2006|NOR|-
+Adrian Ellingsen|F|2001|NOR|-
+Martin Andre Ellingsen|F|1998|NOR|-
+Nicolai Evjen|F|2006|NOR|-
+Vegard Kjellevold Fredriksen|F|2001|NOR|-
+Santeri Hartikainen|F|1999|FIN|-
+Edwin Kvinlog Genlid|F|2007|NOR|-
+Jakop Leibnitz|F|2004|NOR|-
+Emil Nyhus|F|1997|NOR|-
+Peder Skarpjordet|F|2005|NOR|-
+Eliah Slette|F|2008|NOR|-
+Mathias Storlien Olsen|F|2006|NOR|-
+Oliver Tufte Langland|F|2005|NOR|-
+Vetle Østrem Salsten|F|2000|NOR|-
+@Narvik Hockey
+Anton Hjalmarsson|G|1999|SWE|-
+Joona Partanen|G|1993|FIN|-
+Sondre Bolling Vaaler|D|2000|NOR|-
+Daniel Gloppen|D|2004|NOR|-
+Kyrre Haarberg Svarstad|D|2003|NOR|-
+Noah Jacobsen|D|2005|NOR|-
+Oskar Matushkin|D|1997|SWE|-
+Jeppe Meyer|D|2000|NOR|-
+Matteo Mitrovic|D|2003|AUT|-
+Niklas Nilsen|D|2009|NOR|-
+Isak Pantzare|D|1996|SWE|-
+Johan Tørres Selnes|D|2003|NOR|-
+Tobias Åhström|F|1999|SWE|-
+Noah Andersson|F|2002|SWE|-
+Benjamin Byrkjeland|F|1997|SWE|-
+Douglas Byrkjeland|F|2001|SWE|-
+Mathias Dehli|F|2006|NOR|-
+Albin Eriksson|F|2000|SWE|-
+Philip Hägerström|F|2002|SWE|-
+Jesper Kokkonen|F|1993|FIN|-
+Rasmus Koskinen|F|1997|SWE|-
+William Magnusson|F|2000|SWE|-
+Kristian Røykås Marthinsen|F|1999|NOR|-
+Tobias Tveter|F|2003|NOR|-
+Leiv Fogstad Vold|F|1998|NOR|-
+@Nidaros Hockey
+Oscar Darnell|G|2002|SWE|-
+Daniel Lebedeff|G|1999|FIN|-
+Adam Bäckehag|D|2000|SWE|-
+Noah Sandø Gagnås|D|2007|NOR|-
+Michael Gran|D|2007|NOR|-
+Wilhelm Gullhav|D|2004|NOR|-
+Anders Jonassen|D|2002|NOR|-
+Tine Klofutar|D|1999|SLO|-
+Ulrik Kviteng|D|2007|NOR|-
+Anton Öhman|D|1995|SWE|-
+Bård Valstad Solheim|D|2006|NOR|-
+Jack York|D|2000|CAN|-
+Max Henrik Hagesveen Andresen|F|2006|NOR|-
+Alexander Bjurström|F|1998|SWE|-
+Emil Dahl|F|2007|NOR|-
+Edvard Dehli Gjøs|F|2003|NOR|-
+Lukas Fransson|F|1999|SWE|-
+Simen Solbakken Haugen|F|2007|NOR|-
+Ole Indergaard|F|2005|NOR|-
+Ulrik Indergaard|F|2007|NOR|-
+Joachim Johannesen Barmoen|F|2004|NOR|-
+Alieu Moldal Bah|F|2005|NOR|-
+Leonards Rimjans|F|1994|LAT|-
+Teemu Siironen|F|1995|FIN|-
+Håkon Imset Stormli|F|1995|NOR|-
+Emil Szabo Hegle|F|2007|NOR|-
+Sander Thoresen|F|1999|NOR|-
+Sander Vedul-Kjelsås|F|2003|NOR|-
+Fredrik Vethe Bye|F|2006|NOR|-
+Ludwig Wistén|F|1998|SWE|-
+@Stjernen Hockey
+Laban Byrkjeland|G|2004|NOR|-
+Faustas Nauseda|G|2001|LTU|-
+Mattias Alexandersen Juntti|D|2004|NOR|-
+Emil Krabberød Buskoven|D|2001|NOR|-
+Niclas Jessesen|D|1999|NOR|-
+Christopher Lynch|D|2002|SWE|-
+Adrian Martinsen|D|2007|NOR|-
+Theo Nordlund|D|2002|SWE|-
+Håkon Løken Pedersen|D|1998|NOR|-
+Lukas Rhodin|D|2000|SWE|-
+Joakim Aarseth Opsahl|F|2003|NOR|-
+Didrik Baanerud|F|2006|NOR|-
+Mats Bakke Olsen|F|2004|NOR|-
+Nils Didrik Eide Utter|F|2005|NOR|-
+Casper Einvik Myklebust|F|2004|NOR|-
+Jarl Fredrik Tillman|F|2003|NOR|-
+Sander Froberg Lindahl|F|2010|NOR|-
+Elias Gøsta Andersen|F|2009|NOR|-
+Edwin Haug Gran|F|2007|NOR|-
+Linus Hedman|F|2000|SWE|-
+Andreas Heier|F|1993|NOR|-
+Kristian Jakobsson|F|1996|NOR|-
+Sebastian Johansen|F|1997|NOR|-
+William Steinsvik Kuisma|F|2002|NOR|-
+Sole Marius Ryen|F|2003|NOR|-
+Theodor Mateus Steen-Gulbrandsen|F|2003|NOR|-
+Oscar Öhman|F|1997|SWE|-
+Victor Öhman|F|1995|SWE|-
+Linus Rosdahl|F|1997|SWE|-
+Matheo Werner Dubec|F|2008|NOR|-
+@Ringerike Panthers
+Jens Auke Hoekstra|G|2003|NOR|-
+Trym Gran|G|2001|NOR|-
+Adrian Saxrud Danielsen|D|1992|NOR|-
+Johan Dehli Gjøs|D|2006|NOR|-
+Lars Erik Francke-Enersen|D|1999|NOR|-
+Magnus Grønvold Menkerud|D|2003|NOR|-
+Ludvig Hedström|D|2001|SWE|-
+Jens Jøsok Holstad|D|1999|NOR|-
+Albert Lyckåsen|D|2001|SWE|-
+Thomas Lyngås Higson|D|2004|NOR|-
+Kim Robin Bjørnstad|D|1993|NOR|-
+Victor Slettebråten Karadas|D|2009|NOR|-
+Ludvik Kind Bakkevig|F|2006|NOR|-
+John Beaton|F|2000|CAN|-
+Christian Blomqvist|F|1997|SWE|-
+Thomas Bækken|F|2000|NOR|-
+Oliver Calik|F|2004|SWE|-
+Max Freyschuss|F|2001|SWE|-
+Felix Haugen Amundsen|F|2005|NOR|-
+Jonathan Hermansson|F|2000|SWE|-
+William Hille Olsen|F|2007|NOR|-
+Natanael Lindholm|F|2004|SWE|-
+Samuel Salonen|F|1994|FIN|-
+Alex Sjøthun|F|2006|NOR|-
+Tobias Skogstad Falkeid|F|2002|NOR|-
+Mateusz Szurowski|F|2002|SWE|-
+Herman Teslo Skjefstad|F|2004|NOR|-
+Iver Wick Karlsen|F|2005|NOR|-
